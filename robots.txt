@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quixthe2nd.github.io/sitemap.xml
